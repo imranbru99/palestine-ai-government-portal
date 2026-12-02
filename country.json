@@ -1,0 +1,419 @@
+{
+  "name": "Palestine",
+  "slug": "palestine",
+  "iso2": "PS",
+  "accent": "#007A3D",
+  "capital": "Ramallah",
+  "officialName": "State of Palestine",
+  "tagline": "Ramallah desks for the Palestinian Authority under Prime Minister Mustafa",
+  "population": "About 5.5 million",
+  "departmentsOnline": 6,
+  "languages": [
+    "Arabic"
+  ],
+  "heroVariant": "minimal",
+  "valueProps": [
+    "Names President Abbas and Prime Minister Mohammad Mustafa",
+    "Uses the Authority's health, education, finance, interior and social-development ministries",
+    "Routes by governorate and locality, from Ramallah and Hebron to Nablus and Jenin"
+  ],
+  "priorityServices": [
+    "health",
+    "education",
+    "finance",
+    "interior",
+    "social-development",
+    "local-government"
+  ],
+  "nationalFocus": "Palestinian Authority ministries in Ramallah, routed by West Bank governorate and locality.",
+  "geo": {
+    "levels": [
+      "Governorate",
+      "Locality",
+      "Neighbourhood"
+    ],
+    "regions": [
+      {
+        "name": "Ramallah and Al-Bireh",
+        "districts": [
+          {
+            "name": "Ramallah",
+            "areas": [
+              "Al-Masyoun",
+              "Al-Tireh"
+            ]
+          },
+          {
+            "name": "Al-Bireh",
+            "areas": [
+              "Al-Bireh",
+              "Sateh Marhaba"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Hebron",
+        "districts": [
+          {
+            "name": "Hebron",
+            "areas": [
+              "Ain Sara",
+              "Ras Al-Jura"
+            ]
+          },
+          {
+            "name": "Dura",
+            "areas": [
+              "Dura",
+              "Al-Fawwar road"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Nablus",
+        "districts": [
+          {
+            "name": "Nablus",
+            "areas": [
+              "Rafidia",
+              "Al-Makhfiya"
+            ]
+          },
+          {
+            "name": "Huwara",
+            "areas": [
+              "Huwara",
+              "Beita"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Jenin",
+        "districts": [
+          {
+            "name": "Jenin",
+            "areas": [
+              "Jenin",
+              "Al-Zahra"
+            ]
+          },
+          {
+            "name": "Qabatiya",
+            "areas": [
+              "Qabatiya",
+              "Al-Shuhada"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "quality": {
+    "unique": true,
+    "featuresComplete": true,
+    "readmeContact": true,
+    "version": 2
+  },
+  "governmentForm": "The Palestinian Authority exercises civil government under President Mahmoud Abbas, with a prime minister and a council of ministers accountable for the sector ministries.",
+  "executive": "President Mahmoud Abbas is head of the Palestinian Authority. Mohammad Mustafa is Prime Minister. Checked 2 December 2026.",
+  "repoDescription": "Palestine citizen desk for the Palestinian Authority in Ramallah under Prime Minister Mohammad Mustafa, including the Ministry of Health, the Ministry of Education, and the Ministry of Social Development.",
+  "sources": [
+    "https://www.palestinecabinet.gov.ps/",
+    "https://en.wikipedia.org/wiki/Government_of_Palestine"
+  ],
+  "ministries": [
+    {
+      "slug": "health",
+      "name": "Ministry of Health",
+      "icon": "HeartPulse",
+      "description": "Palestinian Authority ministry for government hospitals, primary-health directorates and the insurance card used in those facilities.",
+      "services": [
+        {
+          "name": "Primary-health file",
+          "description": "Open a file at the health directorate for your governorate."
+        },
+        {
+          "name": "Hospital referral",
+          "description": "Ask the clinic for a referral into a government hospital."
+        },
+        {
+          "name": "Health-insurance card",
+          "description": "Ask the directorate about the government health-insurance card."
+        }
+      ],
+      "commonIssues": [
+        "File still held in another governorate",
+        "Referral has no directorate stamp",
+        "Card name differs from the identity card"
+      ],
+      "documentTips": [
+        "Bring the identity card and the previous clinic book.",
+        "The hospital looks for the stamp and the date."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Open a primary-health file",
+          "steps": [
+            {
+              "title": "Name the governorate",
+              "body": "Ramallah and Hebron do not share one file."
+            },
+            {
+              "title": "Keep the stamped referral",
+              "body": "An unsigned note is not a booking."
+            },
+            {
+              "title": "Match the identity card",
+              "body": "Two spellings split the contributions."
+            }
+          ]
+        }
+      ],
+      "role": "health"
+    },
+    {
+      "slug": "education",
+      "name": "Ministry of Education",
+      "icon": "GraduationCap",
+      "description": "Palestinian Authority ministry for public schools and the tawjihi examination record.",
+      "services": [
+        {
+          "name": "Public-school place",
+          "description": "Apply for a place in a public school through the directorate."
+        },
+        {
+          "name": "Tawjihi result check",
+          "description": "Ask how a tawjihi result is verified."
+        },
+        {
+          "name": "School-transfer",
+          "description": "Move a pupil when the family changes locality."
+        }
+      ],
+      "commonIssues": [
+        "School says the locality is outside its area",
+        "Result name differs from the identity card",
+        "Transfer refused because the old school has not released the file"
+      ],
+      "documentTips": [
+        "The birth certificate and the parent's identity card are required.",
+        "Quote the seat number and the year."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Apply for a public-school place",
+          "steps": [
+            {
+              "title": "Start at the directorate",
+              "body": "A school cannot confirm a place the directorate has not opened."
+            },
+            {
+              "title": "Quote the seat number",
+              "body": "A family name alone will not find the candidate."
+            },
+            {
+              "title": "Get the release stamp",
+              "body": "The new directorate will not open a file without it."
+            }
+          ]
+        }
+      ],
+      "role": "education"
+    },
+    {
+      "slug": "finance",
+      "name": "Ministry of Finance",
+      "icon": "Banknote",
+      "description": "Palestinian Authority finance ministry for tax files and the clearances suppliers are asked to show.",
+      "services": [
+        {
+          "name": "Tax-file update",
+          "description": "Update a tax file when a shop changes locality."
+        },
+        {
+          "name": "Clearance for a contract",
+          "description": "Request the clearance a public body asks for before it pays."
+        },
+        {
+          "name": "Receipt copy",
+          "description": "Ask for a copy of a finance receipt already paid."
+        }
+      ],
+      "commonIssues": [
+        "File still shows the old locality",
+        "Clearance older than the body's window",
+        "Copy requested without the month"
+      ],
+      "documentTips": [
+        "Bring the identity card and the shop licence.",
+        "Quote the tax file number."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Update a tax file",
+          "steps": [
+            {
+              "title": "Change the locality",
+              "body": "Invoices that use the old address are queried."
+            },
+            {
+              "title": "Quote the file number",
+              "body": "A shop name is not unique."
+            },
+            {
+              "title": "Give the month",
+              "body": "The office will not search a whole year on a first name."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "interior",
+      "name": "Ministry of Interior",
+      "icon": "Shield",
+      "description": "Palestinian Authority interior ministry for civil status, identity cards and the police extract used when a document is lost.",
+      "services": [
+        {
+          "name": "Identity-card renewal",
+          "description": "Renew a Palestinian identity card at the interior directorate."
+        },
+        {
+          "name": "Civil-status extract",
+          "description": "Order a birth or family extract."
+        },
+        {
+          "name": "Lost-document extract",
+          "description": "Request the police extract another ministry needs before it replaces a paper."
+        }
+      ],
+      "commonIssues": [
+        "Application missing the civil extract",
+        "Extract spelling differs from the identity card",
+        "Extract missing the report number"
+      ],
+      "documentTips": [
+        "Bring the extract the directorate asked for.",
+        "Say whether you need the original entry."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Renew an identity card",
+          "steps": [
+            {
+              "title": "Start in the governorate",
+              "body": "Hebron will not finish a Nablus file by phone."
+            },
+            {
+              "title": "Say which version",
+              "body": "The wrong version is a second visit."
+            },
+            {
+              "title": "Keep the report number",
+              "body": "Education and finance desks ask for it."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "social-development",
+      "name": "Ministry of Social Development",
+      "icon": "HandHeart",
+      "description": "Palestinian Authority ministry for social-assistance files and disability assessments, separate from the health insurance card.",
+      "services": [
+        {
+          "name": "Social-assistance application",
+          "description": "Apply for social assistance through the directorate for your governorate."
+        },
+        {
+          "name": "Disability assessment",
+          "description": "Ask for an assessment so a disability-related file can be opened."
+        },
+        {
+          "name": "Cash-transfer complaint",
+          "description": "Report a missed assistance payment."
+        }
+      ],
+      "commonIssues": [
+        "Application missing the family book",
+        "Assessment sent without a government medical note",
+        "Complaint has no identity number"
+      ],
+      "documentTips": [
+        "Every member needs to be on the civil record you attach.",
+        "The note should come from a government facility."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Apply for social assistance",
+          "steps": [
+            {
+              "title": "List the household",
+              "body": "The directorate will not guess who lives in the house."
+            },
+            {
+              "title": "Bring the medical note",
+              "body": "A private letter may not be enough."
+            },
+            {
+              "title": "Quote the month",
+              "body": "A general complaint with no month is closed."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "local-government",
+      "name": "Ministry of Local Government",
+      "icon": "Landmark",
+      "description": "Palestinian Authority ministry that oversees municipalities and village councils and the papers that start there.",
+      "services": [
+        {
+          "name": "Municipal residence letter",
+          "description": "Ask the municipality for a residence letter other ministries accept."
+        },
+        {
+          "name": "Building-file status",
+          "description": "Ask the municipality about a building file already lodged."
+        },
+        {
+          "name": "Solid-waste complaint",
+          "description": "Report a missed collection in a neighbourhood."
+        }
+      ],
+      "commonIssues": [
+        "Letter rejected as too old",
+        "Status request missing the file number",
+        "Complaint has no street"
+      ],
+      "documentTips": [
+        "It should state the locality and the date.",
+        "Quote the number and the plot."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Request a municipal residence letter",
+          "steps": [
+            {
+              "title": "Use the right municipality",
+              "body": "Ramallah will not certify an Al-Bireh address if the records differ."
+            },
+            {
+              "title": "Quote the file number",
+              "body": "A neighbourhood name can match more than one plot."
+            },
+            {
+              "title": "Name the street",
+              "body": "A governorate name will not dispatch a crew."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
